@@ -1,0 +1,16 @@
+name: "2045"
+channels: [conda-forge]
+dependencies:
+  - python=3.13
+  - numpy
+  - scipy
+  - numba
+  - py-opencv
+  - pillow
+  - matplotlib-base
+  - fonttools
+  - ffmpeg
+  - gxx_linux-64
+  - ispc=1.32
+  - embree=4.5
+  - libopenimagedenoise=2.5

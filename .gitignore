@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+/frames*/
+/out/
+/lume/build/
+*.so
+# generated models, textures and sound: ./get_assets.sh brings them
+/parts/**/*.npz
+/parts/**/*.npy
+/parts/**/*.png
+/parts/**/*.jpg
+/parts/**/*.json
+/parts/**/*.wav
+/parts/**/*.ttf
+/parts/**/raw/
+/parts/**/cache/
+/assets_download/
