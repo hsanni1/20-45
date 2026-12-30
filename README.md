@@ -41,7 +41,7 @@ python3 parts/sky/build_sky.py  # paints the sky, about a minute
 
 `--single-branch` matters: the models live in a separate branch, and without it git downloads them twice.
 
-Look at single moments first, they take seconds:
+Look at single moments first. Loading takes about a minute, then each picture takes seconds:
 
 ```bash
 python3 shot.py 11 18.5 35.6 46.3 57 --w 960 --out out/look --sheet
