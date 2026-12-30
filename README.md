@@ -4,7 +4,7 @@
 
 [![The city after](media/city.jpg)](media/20-45-720p.mp4)
 
-[Watch the film (720p, 21 MB)](media/20-45-720p.mp4)
+[Watch the film (720p, 21 MB)](media/20-45-720p.mp4) · [Read the prompt](PROMPT.md)
 
 A rented room at night. Unpaid bills, a jammed city, a clock at 20:44. The laptop finishes training an AI, the clock flips to 20:45, and a black hole opens in the coffee. On the other side is the same place, after.
 
